@@ -1,0 +1,10 @@
+boto3
+botocore
+awscli
+langchain-aws
+streamlit
+langchain
+langchain-community
+langchain-core
+faiss-cpu
+pypdf
